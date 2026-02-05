@@ -1,3 +1,7 @@
 demo 1
+<<<<<<< HEAD
 demo 2
 demo 3demo 3demo 3
+=======
+
+>>>>>>> parent of 424b83d (revert commit)
